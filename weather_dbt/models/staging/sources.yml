@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: raw                      # tên nhóm nguồn (mình tự đặt)
+    schema: public                 # nằm ở ngăn tủ nào trong Postgres
+    tables:
+      - name: raw_weather_daily    # tên bảng thật
